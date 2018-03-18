@@ -12,3 +12,11 @@
 
 # 3.撰寫
 - `yarn watch`
+
+# 4.上傳
+- `git add .`
+- `git commit -n -m "修改內容"`
+- `git push origin develop`
+
+# 5.同步
+- `git pull origin develop`
