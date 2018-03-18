@@ -8,6 +8,7 @@
 - `cd little-dryad`
 - `yarn install`
 - `yarn global add cz-conventional-changelog`
+- `git checkout develop`
 
 # 3.撰寫
 - `yarn watch`
