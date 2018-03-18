@@ -7,7 +7,7 @@
 - `git clone https://github.com/Jackyyoyoyo/little-dryad.git`
 - `cd little-dryad`
 - `yarn install`
-- `yarn global add cz-conventional-changelog`
+- `yarn global add commitizen`
 - `git checkout develop`
 
 # 3.撰寫
